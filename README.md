@@ -118,19 +118,19 @@ Arrows point from the importing file to the imported one.
 
 ## Deployment
 
-GitHub and GitLab run the same pipeline. Pull requests (GitHub) and merge requests (GitLab) only run the checks; pushes to the default branch (`master`) also deploy to Pages:
+Pull requests on GitHub only run the checks; pushes to the default branch (`master`) also deploy, to GitHub Pages and GitLab Pages respectively:
 
 ```text
- PR / MR     → npm ci → lint → format:check → vite build
+ PR (GitHub) → npm ci → lint → format:check → vite build
  push master → npm ci → lint → format:check → vite build → Pages
 ```
 
-| Host         | Pipeline                                        | URL                                          |
-| ------------ | ----------------------------------------------- | -------------------------------------------- |
-| GitHub Pages | GitHub Actions (`.github/workflows/deploy.yml`) | https://saberliou.github.io/DigitsRecognizer |
-| GitLab Pages | GitLab CI/CD (`.gitlab-ci.yml`)                 | https://saberliou.gitlab.io/DigitsRecognizer |
+| Host         | Pipeline                                           | URL                                          |
+| ------------ | -------------------------------------------------- | -------------------------------------------- |
+| GitHub Pages | GitHub Actions (`.github/workflows/deploy.yml`)    | https://saberliou.github.io/DigitsRecognizer |
+| GitLab Pages | GitLab CI/CD (`.gitlab-ci.yml`, `build` → `pages`) | https://saberliou.gitlab.io/DigitsRecognizer |
 
-The build uses relative paths (`base: './'`), so the same output works under either URL. Push to each remote to trigger its pipeline (e.g. `git push github master` and `git push gitlab master`).
+The build uses relative paths (`base: './'`), so the same output works under either URL.
 
 ## License
 
