@@ -28,12 +28,12 @@
 </p>
 
 <p align="center">
-  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-24.22.3-main?logo=nodedotjs" alt="Node.js 24.22.3" /></a>
-  <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-7.3.8-main?logo=vite" alt="Vite 7.3.8" /></a>
-  <a href="https://alpinejs.dev"><img src="https://img.shields.io/badge/Alpine.js-3.17.5-main?logo=alpinedotjs" alt="Alpine.js 3.17.5" /></a>
-  <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind_CSS-4.3.5-main?logo=tailwindcss" alt="Tailwind CSS 4.3.5" /></a>
-  <a href="https://prettier.io"><img src="https://img.shields.io/badge/Prettier-3.10.1-main?logo=prettier" alt="Prettier 3.10.1" /></a>
-  <a href="https://eslint.org"><img src="https://img.shields.io/badge/ESLint-10.15.0-main?logo=eslint" alt="ESLint 10.15.0" /></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-24.22.3-5FA04E?logo=nodedotjs" alt="Node.js 24.22.3" /></a>
+  <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-7.3.8-9135FF?logo=vite" alt="Vite 7.3.8" /></a>
+  <a href="https://alpinejs.dev"><img src="https://img.shields.io/badge/Alpine.js-3.17.5-8BC0D0?logo=alpinedotjs" alt="Alpine.js 3.17.5" /></a>
+  <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind_CSS-4.3.5-06B6D4?logo=tailwindcss" alt="Tailwind CSS 4.3.5" /></a>
+  <a href="https://prettier.io"><img src="https://img.shields.io/badge/Prettier-3.10.1-F7B93E?logo=prettier" alt="Prettier 3.10.1" /></a>
+  <a href="https://eslint.org"><img src="https://img.shields.io/badge/ESLint-10.15.0-4B32C3?logo=eslint" alt="ESLint 10.15.0" /></a>
 </p>
 
 ## Features
