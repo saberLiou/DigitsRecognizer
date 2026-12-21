@@ -5,10 +5,35 @@
 <h1 align="center">Digits Recognizer</h1>
 
 <p align="center">
-  A one-page web app that recognizes handwritten digits with an artificial neural network (ANN) running entirely in the browser.<br />
-  Live demo:
+  A one-page web app that recognizes handwritten digits with an artificial neural network (ANN) running entirely in the browser.
+</p>
+
+<p align="center">
+  Live site:
   <a href="https://saberliou.github.io/DigitsRecognizer/">GitHub Pages</a> ·
   <a href="https://saberliou.gitlab.io/DigitsRecognizer/">GitLab Pages</a>
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#development">Development</a> ·
+  <a href="#project-architecture">Project Architecture</a> ·
+  <a href="#deployment">Deployment</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/saberLiou/DigitsRecognizer/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/saberLiou/DigitsRecognizer/deploy.yml?branch=master&label=CI&logo=github" alt="GitHub Actions CI" /></a>
+  <a href="https://gitlab.com/saberliou/DigitsRecognizer/-/pipelines"><img src="https://img.shields.io/gitlab/pipeline-status/saberliou%2FDigitsRecognizer?branch=master&label=CI&logo=gitlab" alt="GitLab CI/CD" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-main.svg" alt="License: MIT" /></a>
+</p>
+
+<p align="center">
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-24.22.3-main?logo=nodedotjs" alt="Node.js 24.22.3" /></a>
+  <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-7.3.8-main?logo=vite" alt="Vite 7.3.8" /></a>
+  <a href="https://alpinejs.dev"><img src="https://img.shields.io/badge/Alpine.js-3.17.5-main?logo=alpinedotjs" alt="Alpine.js 3.17.5" /></a>
+  <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind_CSS-4.3.5-main?logo=tailwindcss" alt="Tailwind CSS 4.3.5" /></a>
+  <a href="https://prettier.io"><img src="https://img.shields.io/badge/Prettier-3.10.1-main?logo=prettier" alt="Prettier 3.10.1" /></a>
+  <a href="https://eslint.org"><img src="https://img.shields.io/badge/ESLint-10.15.0-main?logo=eslint" alt="ESLint 10.15.0" /></a>
 </p>
 
 ## Features
@@ -44,8 +69,6 @@ npm run preview  # Serve the built dist/ locally to check the production build
 npm run lint     # Lint with ESLint (`npm run lint:fix` to auto-fix)
 npm run format   # Format with Prettier (`npm run format:check` to check only)
 ```
-
-Tech stack: Alpine.js + Vite + Tailwind CSS v4, linted with ESLint and formatted with Prettier.
 
 ## Project Architecture
 
