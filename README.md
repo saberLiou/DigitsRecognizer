@@ -11,7 +11,8 @@
 <p align="center">
   Live site:
   <a href="https://saberliou.github.io/DigitsRecognizer/">GitHub Pages</a> ·
-  <a href="https://saberliou.gitlab.io/DigitsRecognizer/">GitLab Pages</a>
+  <a href="https://saberliou.gitlab.io/DigitsRecognizer/">GitLab Pages</a> ·
+  <a href="https://saberliou.bitbucket.io/DigitsRecognizer/">Bitbucket Cloud</a>
 </p>
 
 <p align="center">
@@ -22,8 +23,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/saberLiou/DigitsRecognizer/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/saberLiou/DigitsRecognizer/deploy.yml?branch=master&label=CI&logo=github" alt="GitHub Actions CI" /></a>
-  <a href="https://gitlab.com/saberliou/DigitsRecognizer/-/pipelines"><img src="https://img.shields.io/gitlab/pipeline-status/saberliou%2FDigitsRecognizer?branch=master&label=CI&logo=gitlab" alt="GitLab CI/CD" /></a>
+  <a href="https://github.com/saberLiou/DigitsRecognizer/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/saberLiou/DigitsRecognizer/deploy.yml?branch=master&label=Actions&logo=github" alt="GitHub Actions" /></a>
+  <a href="https://gitlab.com/saberliou/DigitsRecognizer/-/pipelines"><img src="https://img.shields.io/gitlab/pipeline-status/saberliou%2FDigitsRecognizer?branch=master&label=CI/CD&logo=gitlab" alt="GitLab CI/CD" /></a>
+  <a href="https://bitbucket.org/saberLiou/digitsrecognizer/pipelines"><img src="https://img.shields.io/bitbucket/pipelines/saberLiou/digitsrecognizer/master?label=Pipelines&logo=bitbucket" alt="Bitbucket Pipelines" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-main.svg" alt="License: MIT" /></a>
 </p>
 
@@ -64,7 +66,7 @@ Commands:
 nvm use          # Switch to the Node.js version in .nvmrc (run `nvm install` first if missing)
 npm install
 npm run dev      # Start the dev server
-npm run build    # Build to dist/ (relative paths, deployable to GitHub Pages, GitLab Pages, or any static host)
+npm run build    # Build to dist/ (relative paths, deployable to GitHub Pages, GitLab Pages, Bitbucket Cloud, or any static host)
 npm run preview  # Serve the built dist/ locally to check the production build
 npm run lint     # Lint with ESLint (`npm run lint:fix` to auto-fix)
 npm run format   # Format with Prettier (`npm run format:check` to check only)
@@ -141,19 +143,20 @@ Arrows point from the importing file to the imported one.
 
 ## Deployment
 
-Pull requests on GitHub only run the checks; pushes to the default branch (`master`) also deploy, to GitHub Pages and GitLab Pages respectively:
+Pull requests on GitHub only run the checks; pushes to the default branch (`master`) also deploy, to GitHub Pages, GitLab Pages and Bitbucket Cloud respectively:
 
 ```text
  PR (GitHub) → npm ci → lint → format:check → vite build
  push master → npm ci → lint → format:check → vite build → Pages
 ```
 
-| Host         | Pipeline                                           | URL                                          |
-| ------------ | -------------------------------------------------- | -------------------------------------------- |
-| GitHub Pages | GitHub Actions (`.github/workflows/deploy.yml`)    | https://saberliou.github.io/DigitsRecognizer |
-| GitLab Pages | GitLab CI/CD (`.gitlab-ci.yml`, `build` → `pages`) | https://saberliou.gitlab.io/DigitsRecognizer |
+| Host            | Pipeline                                           | URL                                              |
+| --------------- | -------------------------------------------------- | ------------------------------------------------ |
+| GitHub Pages    | GitHub Actions (`.github/workflows/deploy.yml`)    | https://saberliou.github.io/DigitsRecognizer/    |
+| GitLab Pages    | GitLab CI/CD (`.gitlab-ci.yml`, `build` → `pages`) | https://saberliou.gitlab.io/DigitsRecognizer/    |
+| Bitbucket Cloud | Bitbucket Pipelines (`bitbucket-pipelines.yml`)    | https://saberliou.bitbucket.io/DigitsRecognizer/ |
 
-The build uses relative paths (`base: './'`), so the same output works under either URL.
+The build uses relative paths (`base: './'`), so the same output works under any of these URLs.
 
 ## License
 
